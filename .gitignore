@@ -1,0 +1,27 @@
+# Virtual environment
+.venv/
+venv/
+
+# PyCharm project files
+.idea/
+
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Model / build artifacts
+*.gguf
+*.bin
+build/
+dist/
+
+# Checkpoints
+*.ckpt
